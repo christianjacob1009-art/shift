@@ -1,0 +1,12 @@
+C:\Users\Administrator\source\repos\ShiftCustoms\ShiftCustoms\obj\Debug\ShiftCustoms.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\ShiftCustoms\ShiftCustoms\obj\Debug\ShiftCustoms.Form1.resources
+C:\Users\Administrator\source\repos\ShiftCustoms\ShiftCustoms\obj\Debug\ShiftCustoms.Properties.Resources.resources
+C:\Users\Administrator\source\repos\ShiftCustoms\ShiftCustoms\obj\Debug\ShiftCustoms.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\ShiftCustoms\ShiftCustoms\obj\Debug\ShiftCustoms.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\ShiftCustoms\ShiftCustoms\bin\Debug\Properties\qwe2.jpg
+C:\Users\Administrator\source\repos\ShiftCustoms\ShiftCustoms\bin\Debug\Properties\qwe1.jpg
+C:\Users\Administrator\source\repos\ShiftCustoms\ShiftCustoms\bin\Debug\ShiftCustoms.exe.config
+C:\Users\Administrator\source\repos\ShiftCustoms\ShiftCustoms\bin\Debug\ShiftCustoms.exe
+C:\Users\Administrator\source\repos\ShiftCustoms\ShiftCustoms\bin\Debug\ShiftCustoms.pdb
+C:\Users\Administrator\source\repos\ShiftCustoms\ShiftCustoms\obj\Debug\ShiftCustoms.exe
+C:\Users\Administrator\source\repos\ShiftCustoms\ShiftCustoms\obj\Debug\ShiftCustoms.pdb
